@@ -1,0 +1,8 @@
+.bdy{
+justify-content: space-around;
+align-items: center;
+display: flex;
+background-color: rgb(59, 141, 94);
+margin: 50px;
+padding: 20px;
+}
